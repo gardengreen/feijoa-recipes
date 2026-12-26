@@ -1,5 +1,7 @@
 # 15 Feijoa Recipes: Jam, Chutney, Muffins and Ice Cream
 
+![Generated illustration of whole and halved feijoas hanging from a leafy branch](images/feijoa-harvest.svg)
+
 Feijoas ripen all at once in autumn, and a healthy backyard tree can drop far more fruit than one household can eat fresh. The good news is that their sweet, aromatic flesh — somewhere between pineapple, guava and mint — works beautifully in both sweet and savoury dishes.
 
 ## Sweet ideas
@@ -9,6 +11,8 @@ Feijoas ripen all at once in autumn, and a healthy backyard tree can drop far mo
 - **Ice cream and sorbet:** blend ripe fruit with cream or coconut milk and freeze.
 - **Crumble and pie:** pair feijoas with apple for a familiar filling with a tropical twist.
 - **Smoothies:** blend with banana, yoghurt and honey for a quick breakfast.
+
+![Generated illustration of a jar of feijoa jam, a feijoa muffin and a bowl of feijoa ice cream](images/feijoa-jam-muffins-ice-cream.svg)
 
 ## Savoury ideas
 
